@@ -110,6 +110,7 @@ With real Mistral agents and Langfuse traces: copy `.env.example` to `.env` and 
 | | | |
 | --- | --- | --- |
 | ![Mistral AI opening talk](docs/hackathon-1.jpg) | ![The venue](docs/hackathon-2.jpg) | ![Teams at work](docs/hackathon-4.jpg) |
+| ![Coffee break](docs/hackathon-3.jpg) | ![Pitch](docs/hackathon-5.jpg) | |
 
 ## Team
 
