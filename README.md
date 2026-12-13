@@ -105,6 +105,12 @@ With real Mistral agents and Langfuse traces: copy `.env.example` to `.env` and 
 | `hack/`, `checks/`, `scripts/` | Generic building blocks prepared before the event (load a series into ClickHouse, forecast, backtest, trace an agent) |
 | `data/dataset/` | A doubled SSH dataset with three more held-out weeks, for future evaluations |
 
+## At the hackathon
+
+| | | |
+| --- | --- | --- |
+| ![Mistral AI opening talk](docs/hackathon-1.jpg) | ![The venue](docs/hackathon-2.jpg) | ![Teams at work](docs/hackathon-4.jpg) |
+
 ## Team
 
 - [Stephan Lagerwaard](https://github.com/stephlow)
