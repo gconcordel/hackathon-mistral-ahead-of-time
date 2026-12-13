@@ -7,7 +7,7 @@ Codename in the code and the console: *Ahead of Time*.
 
 ![Demo: an attack is injected, the forecast flags it, the agents work the case, a human approves the block](docs/demo.gif)
 
-[Full demo video (77 s)](docs/demo.mp4)
+[Full demo video (77 s)](docs/demo.mp4) · [Pitch deck (PDF)](docs/pitch.pdf)
 
 ## The problem
 
@@ -27,6 +27,8 @@ SSH logs ──> ClickHouse ──> Timestral ──> Mistral agents ──> hum
              /24 network     (median, q90) critic, drafter    without it         the LLM
                     └─────────────── every step traced in Langfuse ───────────────┘
 ```
+
+![Architecture: ClickHouse, Timestral, four Mistral agents, Langfuse and the human analyst](docs/architecture.png)
 
 1. **Data (ClickHouse).** 655,000 real SSH log lines ([Loghub OpenSSH](https://github.com/logpai/loghub)) are
    loaded and parsed in SQL into one hourly series of failed logins per attacking /24 network: 147 networks,
